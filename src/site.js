@@ -4,10 +4,10 @@ import pages from './content/pages.json';
 export { countries, pages };
 
 /* ---------- Official contact details (from the approved copy) ---------- */
-export const PTCL = '021-35845655';
-export const MOBILE = '0330-1145053';
-export const WA_NUMBER = '923301145053';
-export const SITE_URL = 'www.pathwayconsultancy.pk';
+export const PTCL = '021-35244413';
+export const MOBILE = '0328-2934713';
+export const WA_NUMBER = '923282934713';
+export const SITE_URL = 'www.pathwayconsultancy.co';
 export const ADDRESS = 'Office No. 302, Building 9-C, Street No. 10, Badar Commercial Area, DHA Phase 5, Karachi, Pakistan';
 export const IMPORTANT =
   'We are an independent private consultancy, not an embassy, consulate or official visa application centre. Approval, entry decisions, processing times and appointment availability are controlled by the relevant authorities. Consultancy service fees are separate from official fees. We do not provide employment/work-permit or study/academic visa services.';
